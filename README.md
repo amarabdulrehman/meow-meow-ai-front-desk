@@ -1,5 +1,19 @@
 # Meow Meow Veterinary Hospital: AI Front Desk + PayPal Braintree No-Show Protection
 
+[![Tests](https://github.com/amarabdulrehman/meow-meow-ai-front-desk/actions/workflows/test.yml/badge.svg)](https://github.com/amarabdulrehman/meow-meow-ai-front-desk/actions/workflows/test.yml)
+![AI Agents Arena 2.0: 2nd place](https://img.shields.io/badge/AI%20Agents%20Arena%202.0-2nd%20place-d97757)
+![n8n](https://img.shields.io/badge/n8n-5%20workflows-EA4B71?logo=n8n&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-tool%20calling-4285F4?logo=googlegemini&logoColor=white)
+
+**Demo video:** https://youtu.be/TzSrkGklnqM
+
+![How one message becomes a booking: the AI understands, plain code decides and acts](docs/how-it-works.png)
+
+| Customer website | Staff console (AI billing, human approval) |
+|---|---|
+| ![Meow Meow clinic website: book your pet's visit in one message](docs/website.jpg) | ![Staff console: the AI drafts a bill from the vet's notes, staff approve it](docs/staff-console.jpg) |
+
+
 An AI receptionist for a vet clinic, built in **n8n** for **AI Agents Arena 2.0 (CUI Tech Fest 2026)**.
 A pet owner sends one message, and the system books, cancels or reschedules on **Google Calendar**, records it in **Google Sheets**, emails a confirmation, and hands anything medical to staff.
 
@@ -78,3 +92,7 @@ Staff PIN: `staff.pin` in Config (demo default `4242`).
 - Free-tier LLM quotas (mitigated by fallback tiers).
 
 Built by **Amar**.
+
+## Tests
+
+`npm test` (Node 20+, no n8n instance or API keys) checks all five exported workflows on every push: every connection points at a real node, all Code nodes compile, webhook paths are unique, the agent has its five booking tools, and no secrets are committed.
