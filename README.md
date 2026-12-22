@@ -1,7 +1,7 @@
 # Meow Meow Veterinary Hospital: AI Front Desk + PayPal Braintree No-Show Protection
 
 [![Tests](https://github.com/amarabdulrehman/meow-meow-ai-front-desk/actions/workflows/test.yml/badge.svg)](https://github.com/amarabdulrehman/meow-meow-ai-front-desk/actions/workflows/test.yml)
-![AI Agents Arena 2.0: 2nd place](https://img.shields.io/badge/AI%20Agents%20Arena%202.0-2nd%20place-d97757)
+![AI Agents Arena 2.0: 1st Runner-Up](https://img.shields.io/badge/AI%20Agents%20Arena%202.0-1st%20Runner--Up-d97757)
 ![n8n](https://img.shields.io/badge/n8n-5%20workflows-EA4B71?logo=n8n&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-tool%20calling-4285F4?logo=googlegemini&logoColor=white)
 
